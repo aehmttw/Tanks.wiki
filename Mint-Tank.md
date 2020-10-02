@@ -1,5 +1,5 @@
 # About
-The Mint tank is the second hostile enemy tank that the player encounters. It isn't that easy to defeat, and gives 2 coins when destroyed. This tank randomly wanders around the level, except when it dodges bullets and avoids mines.
+The Mint tank is a hostile enemy tank that the player often encounters. It isn't that easy to defeat, and gives 2 coins when destroyed. This tank randomly wanders around the level, except when it dodges bullets and avoids mines.
 
 The Mint tank uses the aggressive "track" turret behavior. It aims at the enemy tank (you) and shoots as soon as it can hit you. The bullets don't bounce, but move faster than normal.
 
