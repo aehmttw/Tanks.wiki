@@ -1,5 +1,5 @@
 # About
-The Brown tank (RGB: 150/80/0) is the first hostile enemy tank that the player encounters. It is the easiest AI-controlled tank to defeat, and gives 1 coin when destroyed. This tank does not move by itself (but it can be pushed by another tank). 
+The Brown tank is the first hostile enemy tank that the player encounters. It is the easiest AI-controlled tank to defeat, and gives 1 coin when destroyed. This tank does not move by itself (but it can be pushed by another tank). 
 
 This tank, along with the Gray tank, is the most common tank in the random level generator. 
 
@@ -18,7 +18,7 @@ The Brown tank will not actively hunt you down, so feel free to directly confron
 * Turret AI type: wander
 * Motion: disabled
 * Bullet: normal
-  * Bullet speed: 6.25
+  * Bullet speed: 3.125
   * Bullet bounces: 1
   * Bullet effect: regular trail
   * Bullet damage: 1
