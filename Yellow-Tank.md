@@ -13,7 +13,6 @@ The Yellow tank does not try to hunt you down. It is faster than the Gray tank, 
 * Maximum bullets this tank can have on screen: 1
 * Shot cooldown: 0.4-0.6 sec
 * Mine cooldown: 2.0-6.0 sec
-* Maximum mines this tank can have on screen: 2
 * Turret speed: 0.03
 * Turret AI type: bounce
 * Motion: enabled
