@@ -1,5 +1,5 @@
 # About
-The Gray tank is the second hostile enemy tank that the player encounters. It is the second easiest AI-controlled tank to defeat, and gives 1 coin when destroyed. This tank randomly wanders around the level, expect when it dodges bullets and avoids mines.
+The Gray tank is the second hostile enemy tank that the player encounters. It is the second easiest AI-controlled tank to defeat, and gives 1 coin when destroyed. This tank randomly wanders around the level, except when it dodges bullets and avoids mines.
 
 This tank, along with the Brown tank, is the most common tank in the random level generator. 
 
